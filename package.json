@@ -1,0 +1,12 @@
+{
+  "name": "project-structure-root-app-repro",
+  "private": true,
+  "type": "module",
+  "scripts": { "lint": "eslint src" },
+  "devDependencies": {
+    "eslint": "9.39.1",
+    "eslint-plugin-project-structure": "3.14.6",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.46.4"
+  }
+}
